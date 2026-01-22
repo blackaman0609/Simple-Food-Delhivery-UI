@@ -1,0 +1,149 @@
+*{
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+  font-family: Arial;
+}
+
+.layout{
+  display: grid;
+  grid-template-rows: 80px 1fr 120px;
+  grid-template-columns: 200px 1fr;
+  grid-template-areas:
+    "header header"
+    "aside main"
+    "footer footer";
+  height: 100vh;
+}
+
+header{
+  grid-area: header;
+  background-color: #ff5722;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.logo img{
+  height: 100px;
+  position: relative;
+  left: -40px;
+}
+
+h1{
+  color: white;
+  position: relative;
+  left: -280px;
+}
+
+header nav a{
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.search{
+  display: flex;
+}
+
+.search input{
+  padding: 6px;
+}
+
+.search button{
+  padding: 6px 10px;
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+aside{
+  grid-area: aside;
+  background: #ffe0b2;
+  padding: 15px;
+}
+
+aside h3{
+  background: #ff9800;
+  padding: 8px;
+}
+
+aside a{
+  display: block;
+  text-decoration: none;
+  margin: 10px 0;
+  color: black;
+}
+
+aside a:hover{
+  background-color: white;
+  font-weight: bold;
+}
+
+main{
+  grid-area: main;
+  padding: 20px;
+  background-image: url(images/background.jpg);
+  background-size: cover;
+}
+
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card{
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 0 10px orangered;
+}
+
+.card img{
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card:hover{
+  transform: translateY(-10px);
+}
+
+.price{
+  font-weight: bold;
+  color: green;
+}
+
+.card button{
+  padding: 6px 10px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer{
+  grid-area: footer;
+  background: #212121;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.footer-box h4{
+  margin-bottom: 10px;
+}
+
+.copy{
+  text-align: center;
+  background: black;
+  color: white;
+  padding: 10px;
+}
